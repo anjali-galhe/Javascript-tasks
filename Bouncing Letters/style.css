@@ -1,0 +1,43 @@
+:root{
+  --bounce-distance: 14px;
+  --bounce-duration: 520ms;
+  --letter-gap: 0.02em;
+  --font-size: 48px;
+}
+
+body {
+  display: flex;
+  min-height: 100vh;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(180deg, #0f172a, #071033);
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+}
+
+.title {
+  font-size: var(--font-size);
+  letter-spacing: var(--letter-gap);
+  cursor: default;
+  user-select: none;
+}
+
+.title .letter {
+  display: inline-block;
+  transform-origin: center bottom;
+  will-change: transform;
+  padding: 0 0.03em;
+}
+
+@keyframes bounceUp {
+  0%   { transform: translateY(0px); }
+  25%  { transform: translateY(calc(-1 * var(--bounce-distance))) scale(1.06); }
+  55%  { transform: translateY(4px) scale(0.98); }
+  75%  { transform: translateY(-2px) scale(1.02); }
+  100% { transform: translateY(0px); }
+}
+
+.title .letter.bounce {
+  animation: bounceUp var(--bounce-duration) cubic-bezier(.2,.8,.2,1) forwards;
+}

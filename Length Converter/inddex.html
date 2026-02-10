@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Length Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="converter">
+  <h2>Length <span>Converter</span>📏</h2>
+
+  <input type="number" id="inputValue" placeholder="Enter value">
+
+  <select id="fromUnit">
+    <option value="meters">Meter</option>
+    <option value="kilometers">Kilometer</option>
+    <option value="centimeters">Centimeter</option>
+    <option value="inches">Inch</option>
+    <option value="foot">Foot</option>
+  </select>
+
+  <select id="toUnit">
+    <option value="meters">Meter</option>
+    <option value="kilometers">Kilometer</option>
+    <option value="centimeters">Centimeter</option>
+    <option value="inches">Inch</option>
+    <option value="foot">Foot</option>
+    
+  </select>
+
+  <button onclick="convert()">Convert</button>
+
+  <h3 id="result"></h3>
+
+</div>
+<script src="script.js"></script>
+
+</body>
+</html>

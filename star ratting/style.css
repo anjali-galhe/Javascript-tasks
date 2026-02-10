@@ -1,0 +1,38 @@
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background-color: #f4f4f4;
+  font-family: Arial, sans-serif;
+}
+
+.star-rating {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.star {
+  font-size: 40px;
+  color: gray;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.star:hover,
+.star.hovered {
+  color: gold;
+}
+
+.star.active {
+  color: gold;
+}
+
+#rating-value {
+  margin-top: 15px;
+  font-size: 18px;
+  color: #333;
+  font-weight: bold;
+}

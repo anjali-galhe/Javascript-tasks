@@ -1,0 +1,38 @@
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #f3f4f6;
+  margin: 0;
+}
+
+.container {
+  width: 600px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+textarea {
+  width: 80%;
+  height: 120px;
+  padding: 10px;
+  font-size: 16px;
+  resize: none;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+p {
+  font-size: 18px;
+  margin-top: 10px;
+  text-align: right;
+}
+
+#count {
+  font-weight: bold;
+  color: #0077ff;
+}

@@ -1,0 +1,42 @@
+body{
+    text-align: center;
+    height: 100vh;
+    align-items: center;
+    background-color: #eab676;
+    display: flex;
+    justify-content: center;
+}
+.converter h2{
+    font-size: 60px;
+    color: #eeeee4;
+}
+.converter h2 span{
+    color: #e28743;
+}
+.converter input{
+     padding: 10px;
+     border-radius: 10px;
+     font-size: 15px;
+     border: none;
+}
+#fromUnit{
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 15px;
+     border: none;
+}
+#toUnit{
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 15px;
+    border: none;
+}
+button{
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 15px;
+    border: none;
+    background-color: chocolate;  
+    color: aliceblue; 
+    margin-left: 25px;
+}
